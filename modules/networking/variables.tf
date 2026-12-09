@@ -20,3 +20,10 @@ variable "subnets" {
     public            = bool
   }))
 }
+
+
+
+variable "nat_subnet" {
+  description = "Public subnet key used for the NAT Gateway"
+  type        = string
+}
